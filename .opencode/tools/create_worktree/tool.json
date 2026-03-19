@@ -1,0 +1,37 @@
+{
+    "name": "create_worktree",
+    "description": "Cria uma nova Git Worktree isolada para executar uma tarefa do PLANNING.md de forma segura.",
+    "parameters": {
+        "type": "object",
+        "properties": {
+            "branch_type": {
+                "type": "string",
+                "description": "O prefixo semântico da branch baseado na tarefa.",
+                "enum": [
+                    "feat",
+                    "fix",
+                    "chore",
+                    "refactor",
+                    "docs",
+                    "test"
+                ]
+            },
+            "task_name": {
+                "type": "string",
+                "description": "O nome curto ou ID da tarefa em kebab-case (ex: setup-dynamodb, task-1)."
+            }
+        },
+        "required": [
+            "branch_type",
+            "task_name"
+        ]
+    },
+    "execution": {
+        "command": "bash",
+        "args": [
+            "./.tools/create_worktree.sh",
+            "{{branch_type}}",
+            "{{task_name}}"
+        ]
+    }
+}

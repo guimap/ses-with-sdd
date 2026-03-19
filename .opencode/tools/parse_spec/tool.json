@@ -1,0 +1,20 @@
+{
+    "name": "parse_spec",
+    "description": "Ferramenta para ler e extrair os dados estruturados do arquivo spec.md usando o openspec.",
+    "parameters": {
+        "type": "object",
+        "properties": {
+            "spec_file": {
+                "type": "string",
+                "default": "spec.md"
+            }
+        }
+    },
+    "execution": {
+        "command": "bash",
+        "args": [
+            "./.tools/run_openspec.sh",
+            "{{spec_file}}"
+        ]
+    }
+}
