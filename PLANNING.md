@@ -69,16 +69,16 @@ Implementação de estrutura base para lambdas AWS TypeScript com padrão pipeli
 - [ ] Implementar pipe de persistência (Database)
 - [ ] Implementar pipe de logging/auditoria
 
-### 9. Testes Unitários [BLOCKED: 1, 2, 3, 4, 5, 6, 7, 8]
+### 9. Testes Unitários [DONE]
 **Depende de todas as implementações anteriores**
-- [ ] Configurar ambiente de testes Jest
-- [ ] Escrever testes para interfaces core
-- [ ] Escrever testes para pipeline core
-- [ ] Escrever testes para middleware
-- [ ] Escrever testes para lambda handler factory
-- [ ] Escrever testes para utilitários AWS
-- [ ] Escrever testes para sistema de saída
-- [ ] Escrever testes para pipes de exemplo
+- [x] Configurar ambiente de testes Jest
+- [x] Escrever testes para interfaces core
+- [x] Escrever testes para pipeline core
+- [x] Escrever testes para middleware
+- [x] Escrever testes para lambda handler factory
+- [x] Escrever testes para utilitários AWS
+- [x] Escrever testes para sistema de saída
+- [x] Escrever testes para pipes de exemplo
 
 ### 10. Documentação e Exemplos [BLOCKED: 1, 2, 3, 4, 5, 6, 7, 8]
 **Depende de todas as implementações anteriores**
