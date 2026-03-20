@@ -1,0 +1,52 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "permission": {
+"openspec": "allow",
+"mkdir": "allow",
+        "bash": {
+            "*": "ask",
+            "git *": "allow",
+            "git commit *": "deny",
+            "git push *": "deny",
+            "grep *": "allow"
+        }
+    },
+    "agent": {
+        "executor": {
+            "permission": {
+                "bash": {
+                    "*": "ask",
+                    "cat *": "allow",
+                    "ps -p": "allow",
+                    "grep *": "allow",
+                    "tail": "allow",
+                    "mkdir": "allow",
+                    "git *": "allow",
+                    "find *": "allow",
+                    "head *": "allow",
+                    "ls *": "allow",
+                    "npm *": "allow",
+                    "openspec*": "allow"
+                }
+            }
+        },
+        "coder": {
+            "permission": {
+                "bash": {
+                    "*": "ask",
+                    "git *": "allow",
+                    "find *": "allow",
+                    "head *": "allow",
+                    "cat *": "allow",
+                    "ls *": "allow",
+                    "npm *": "allow",
+                    "opencode": "allow",
+                    "openspec*": "allow",
+                    "npx *": "allow",
+                    "opencode *": "allow",
+                    "openspec *": "allow"
+                }
+            }
+        }
+    }
+}
