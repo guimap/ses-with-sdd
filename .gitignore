@@ -18,3 +18,5 @@
 .opencode/command/opsx-propose.md
 .opencode/command/opsx-sync.md
 .opencode/command/opsx-verify.md
+worktree
+worktree/*
